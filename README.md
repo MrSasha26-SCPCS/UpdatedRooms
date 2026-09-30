@@ -1,4 +1,4 @@
-# UpdatedRooms (v1.2)
+# UpdatedRooms (v1.3)
 SCP: CS plugin
 
 Данный плагин улучшает некоторые комнаты, а именно:
