@@ -1,4 +1,4 @@
-# UpdatedRooms (v1.3)
+# UpdatedRooms (v1.4)
 SCP: CS plugin
 
 Данный плагин улучшает некоторые комнаты, а именно:
@@ -15,3 +15,5 @@ SCP: CS plugin
 Гайд по установке:
 1) Файл `.dll` поместить в папку с остальными плагинами;
 2) Файл `smoke.ogg` поместить в папки `Plugins/client/Android` и `Plugins/client/Windows`.
+
+**Примечание:** по техническим причинам Lockroom не работает
